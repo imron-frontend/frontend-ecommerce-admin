@@ -1,0 +1,26 @@
+[
+    {
+        "nama": "Women's Skrit",
+        "harga": "68000",
+        "gambar": "foto\/st5.jpeg",
+        "kategori": "produk1"
+    },
+    {
+        "nama": "Tunik Wanita",
+        "harga": "117800",
+        "gambar": "foto\/dt1.jpg",
+        "kategori": "produk1"
+    },
+    {
+        "nama": "Audy Skirt",
+        "harga": "56000",
+        "gambar": "foto\/rok2.jpg",
+        "kategori": "produk3"
+    },
+    {
+        "nama": "Oro Pants",
+        "harga": "65000",
+        "gambar": "foto\/oro1.jpeg",
+        "kategori": "produk4"
+    }
+]

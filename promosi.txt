@@ -1,0 +1,36 @@
+{
+    "konten": [
+        {
+            "judul": "Tunik Wanita",
+            "gambar": [
+                "foto\/dt4.jpg",
+                "foto\/dt2.jpg",
+                "foto\/dt3.jpg"
+            ]
+        },
+        {
+            "judul": "Audy Skirt",
+            "gambar": [
+                "foto\/rok1.jpg",
+                "foto\/rok2.jpg",
+                "foto\/oro4.jpg"
+            ]
+        },
+        {
+            "judul": "Oro Pants",
+            "gambar": [
+                "foto\/oro4.jpg",
+                "foto\/oro3.jpeg",
+                "foto\/oro1.jpeg"
+            ]
+        },
+        {
+            "judul": "Setelan Rok",
+            "gambar": [
+                "foto\/st2.jpeg",
+                "foto\/st5.jpeg",
+                "foto\/st6.jpg"
+            ]
+        }
+    ]
+}

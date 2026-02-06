@@ -1,0 +1,6 @@
+{
+    "nama_toko": "SALSA AKHTAR",
+    "whatsapp": "6285866064853",
+    "shopee": "https:\/\/shopee.co.id\/salsaakhtarr",
+    "video": "video\/vid.mp4"
+}
